@@ -14,3 +14,4 @@ Besides, several aspects of the core language (such as print and exec being stat
 
 **3. Write a program that accepts a sentence and prints the number of letters and digits in Sentence.**
 
+![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/ICP%2001/Documentation/3.JPG)
