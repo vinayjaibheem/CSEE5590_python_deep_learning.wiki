@@ -1,33 +1,33 @@
-**Member 1 Name:** Fatema Hasta
-**Class id:** 10
+**Member 1 Name:** Fatema Hasta     
+**Class id:** 10     
 
-**Member 2 Name:** Vinay Jaibheem
-**Class id:** 11
+**Member 2 Name:** Vinay Jaibheem     
+**Class id:** 11     
 
-**ICP team ID:** 9
+**ICP team ID:** 9     
 
-**The Summary of the Lab Assignment 1 is:**
+**The Summary of the Lab Assignment 1 is:**     
 
-**1. State differences between Python 2 and Python 3 version.**
+**1. State differences between Python 2 and Python 3 version.**     
 
-* Short version: Python 2.x is legacy, Python 3.x is the present and future of the language
-* Python 3.0 was released in 2008. The final 2.x version 2.7 release came out in mid-2010, with a statement of extended support for this end-of-life release. The 2.x branch will see no new major releases after that. 3.x is under active development and has already seen over five years of stable releases, including version 3.3 in 2012, 3.4 in 2014, 3.5 in 2015, and 3.6 in 2016. This means that all recent standard library improvements, for example, are only available by default in Python 3.x.
+* Short version: Python 2.x is legacy, Python 3.x is the present and future of the language      
+* Python 3.0 was released in 2008. The final 2.x version 2.7 release came out in mid-2010, with a statement of extended support for this end-of-life release. The 2.x branch will see no new major releases after that. 3.x is under active development and has already seen over five years of stable releases, including version 3.3 in 2012, 3.4 in 2014, 3.5 in 2015, and 3.6 in 2016. This means that all recent standard library improvements, for example, are only available by default in Python 3.x.     
 
-* Guido van Rossum (the original creator of the Python language) decided to clean up Python 2.x properly, with less regard for backwards compatibility than is the case for new releases in the 2.x range. The most drastic improvement is the better Unicode support (with all text strings being Unicode by default) as well as saner bytes/Unicode separation.
+* Guido van Rossum (the original creator of the Python language) decided to clean up Python 2.x properly, with less regard for backwards compatibility than is the case for new releases in the 2.x range. The most drastic improvement is the better Unicode support (with all text strings being Unicode by default) as well as saner bytes/Unicode separation.      
+  
+* Besides, several aspects of the core language (such as print and exec being statements, integers using floor division) have been adjusted to be easier for newcomers to learn and to be more consistent with the rest of the language, and old cruft has been removed (for example, all classes are now new-style, "range()" returns a memory efficient iterable, not a list as in 2.x).     
 
-* Besides, several aspects of the core language (such as print and exec being statements, integers using floor division) have been adjusted to be easier for newcomers to learn and to be more consistent with the rest of the language, and old cruft has been removed (for example, all classes are now new-style, "range()" returns a memory efficient iterable, not a list as in 2.x).
+* There is unicode feature that Python 3 provides whereas Python 2 works on ASCII.     
+* Python 3 gives exact output for integer division value whereas Python 2 rounds up the figure     
+* Both have different **print** syntax statements     
 
-* There is unicode feature that Python 3 provides whereas Python 2 works on ASCII.
-* Python 3 gives exact output for integer division value whereas Python 2 rounds up the figure
-* Both have different **print** syntax statements
-
-**2. a) Write a python program for the following:–Take the user first name and last name and print it in reversed form**
+**2. a) Write a python program for the following:–Take the user first name and last name and print it in reversed form**     
 
 ![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/ICP%2001/Documentation/reverse.png)    
 
-**b) Take two numbers from user and perform arithmetic operations on them.**
+**b) Take two numbers from user and perform arithmetic operations on them.**      
 ![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/ICP%2001/Documentation/arithmetic.png)     
 
-**3. Write a program that accepts a sentence and prints the number of letters and digits in Sentence.**
+**3. Write a program that accepts a sentence and prints the number of letters and digits in Sentence.**      
 
 ![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/ICP%2001/Documentation/3.JPG)
