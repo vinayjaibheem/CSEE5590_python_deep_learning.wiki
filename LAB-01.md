@@ -1,10 +1,10 @@
-## Member 1 Name: Fatema Hasta
-## Class id: 10
+### Member 1 Name: Fatema Hasta
+### Class id: 10
 
-## Member 2 Name: Vinay Jaibheem
-## Class id: 11
+### Member 2 Name: Vinay Jaibheem
+### Class id: 11
 
-## ICP team ID: 9
+### ICP team ID: 9
 
 **Introduction:**
 
