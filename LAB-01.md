@@ -68,7 +68,7 @@ h. Create instances of all classes and show the relationship between them**
 
 ![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB%201/Documentation/quest45.png)
 
-**5. Programmed a code which downloads a webpage containing a table using Request library, then parses the page using Beautifusoup library **
+**5. Programmed a code which downloads a webpage containing a table using Request library, then parses the page using Beautifusoup library**
 
 ![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB%201/Documentation/quest50.png)
 
