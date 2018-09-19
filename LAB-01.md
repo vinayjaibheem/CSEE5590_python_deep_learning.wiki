@@ -4,7 +4,11 @@
 ### Member 2 Name: Vinay Jaibheem
 ### Class id: 11
 
-### ICP team ID: 9
+### ICP team ID: 9        
+
+### Video Link: https://www.youtube.com/watch?v=MwhEo_9c7Fk&t=6s          
+
+### Github Source Code Link: https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/tree/master/LAB%201          
 
 **Introduction:**
 
@@ -78,3 +82,5 @@ h. Create instances of all classes and show the relationship between them**
 ![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB%201/Documentation/quest50.png)
 
 ![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB%201/Documentation/quest51.png)
+
+In the above screenshot, used beautiful soap library to parse the table, hence the table rows and hence the table cells and table headers and then stored all this into a text file.
