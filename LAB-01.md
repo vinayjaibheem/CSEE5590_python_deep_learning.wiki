@@ -33,17 +33,22 @@ Output: p**
 
 ![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB%201/Documentation/quest10.png)
 
+In the above screenshot, we can see that our input string is deep data structure which is separated to individual characters and stored in a list.
+
 ![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB%201/Documentation/quest11.png)
 
-**2. Programmed a code such that it removes everything in the File1which is insideFile2.**
+**2. Programmed a code such that it removes everything in the File1 which is inside File2**
 
 ![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB%201/Documentation/quest20.png)
+
+We wrote a program which reads all the information from file A and file B and stores the information in two different lists. And finally, in third list we will put the words which are not matched in both the files.
 
 ![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB%201/Documentation/quest21.png)
 
 **3. Finding the list of students who are attending “python” classes but not “Web Application”**
 
 ![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB%201/Documentation/quest30.png)
+Wrote a program where we will make use “difference” method which is available in python to find the difference of two sets.
 
 **4. Python program to create the following management systems. 
 a. Hospital admission System (e.g. classes Patient, Doctor, Medical Admission Clerk, Book, Nurse,etc.)
