@@ -39,29 +39,29 @@ Objectives are as follows,
 
 4) For this task we tried to calculate the accuracy score with change in 'K' (nearest neighbours).
 
-**1. Perform Naive Bayes classification on dataset and evaluate model. 
+**1. Perform Naive Bayes classification on dataset and evaluate model.** 
 Input:Diabetes dataset (input.txt)
 Output: Test accuracy of model
 
 In this we took the diabetes dataset, and plotted each field/category of the dataset using matplotib and 
 then evaluated the dataset on the Naive Bayes model outputting the testing accuracy.
-![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB2/Documentation/code1.png)
-![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB2/Documentation/output1.png)
-![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB2/Documentation/AGE.png)
+![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB%202/Documentation/code1.png)
+![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB%202/Documentation/output1.png)
+![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB%202/Documentation/AGE.png)
 
-![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB2/Documentation/BMI.png)
-![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB2/Documentation/BP.png)
-![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB2/Documentation/S1.png)
+![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB%202/Documentation/BMI.png)
+![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB%202/Documentation/BP.png)
+![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB%202/Documentation/S1.png)
 
-![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB2/Documentation/S2.png)
-![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB2/Documentation/S3.png)
-![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB2/Documentation/S4.png)
+![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB%202/Documentation/S2.png)
+![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB%202/Documentation/S3.png)
+![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB%202/Documentation/S4.png)
 
-![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB2/Documentation/S5.png)
-![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB2/Documentation/S6.png)
+![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB%202/Documentation/S5.png)
+![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB%202/Documentation/S6.png)
 ![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB2/Documentation/SEX.png)
 
-![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB2/Documentation/Y.png)
+![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB%202/Documentation/Y.png)
 
 **2. Implement Support Vector Machine classification**
 
@@ -81,12 +81,12 @@ bigrams and then the top 5 bigrams using FreqDist(). We then found the most repe
 bigrams and concatenated them .
 
 
-![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB2/Documentation/input.png)
-![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB2/Documentation/code2.png)
-![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB2/Documentation/output2.png)
-![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB2/Documentation/lemma.png)
-![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB2/Documentation/bigrams.png)
-![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB2/Documentation/bigram_freq.png)
+![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB%202/Documentation/input.png)
+![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB%202/Documentation/code2.png)
+![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB%202/Documentation/output2.png)
+![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB%202/Documentation/lemma.png)
+![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB%202/Documentation/bigrams.png)
+![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB%202/Documentation/bigram_freq.png)
 
 **4. Reporting our views on the k nearest neighbor algorithm when we change the K**
 
