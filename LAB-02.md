@@ -30,7 +30,7 @@ Objectives are as follows,
 1)	In this we took the diabetes dataset, and plotted each field/category of the dataset using matplotib and 
         then evaluated the dataset on the Naive Bayes model outputting the testing accuracy.
 
-2)      For this task we took diabetes dataset, and used 'poly' kernel with degree 4 and 'rbf' kernel for training the model and comparing the accuracy between these two models.
+2) For this task we took diabetes dataset, and used 'poly' kernel with degree 4 and 'rbf' kernel for training the model and comparing the accuracy between these two models.
 
 3)	We took 'Emotion wiki' page to parse the web page and perform lemmatizaton on the text data. We now used 
         the text data to find the bigrams in the input file. Then used Counter to calculate the frequency of the 
