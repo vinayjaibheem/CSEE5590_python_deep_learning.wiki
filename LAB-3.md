@@ -69,7 +69,7 @@ CASE3: batch_size = 50
 CASE4: batch_size = 128
        nb_classes = 10
        nb_epoch = 100
-       optimizer=SGD
+       optimizer=RMSprop
        Results: Accuracy- 93% Loss- 29%
 
 ![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB3/Documentation/128batches_100epochs%20RMS%201.png)
