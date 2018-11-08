@@ -53,6 +53,8 @@ Case 3: batch_size = 40
        optimizer=SGD
        Results: Loss- 14%
 
+Looking at the statistics we realised that CASE2 performed better that CASE 1 and CASE3, since loss was less in CASE2.
+
 2) To achieve logistic regression, we used to MNIST dataset of handwritten digits. We built a Sequential model and tuned the model with varying hyperparameters and checked which suited the best while calculating the loss and accuracy and also plotting these values in tensorboard. We had 4 cases:
 
 ![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB3/Documentation/tensorboard.png)
