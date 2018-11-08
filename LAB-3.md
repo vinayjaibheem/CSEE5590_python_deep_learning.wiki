@@ -24,7 +24,34 @@ Objectives are as follows,
 
 **Approaches:**
 
-1)	
+1) To achieve linear regression, we have used MNIST dataset which contains handwritten digits. We built sequential model and trained the model by varying epochs, batch size and optimizer. We noted down all the observations for different values. And calculated the loss and plotted these values in tensorboard. We had 3 cases:
+
+![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB3/Documentation/Screenshot%20(175).png)
+Case 1: batch_size = 128
+       nb_classes = 10
+       nb_epoch = 30
+       optimizer=SGD
+       Results: Loss- 19%
+
+![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB3/Documentation/Screenshot%20(176).png)
+
+![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB3/Documentation/Screenshot%20(177).png)
+
+![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB3/Documentation/Screenshot%20(178).png)
+Case 2: batch_size = 40
+       nb_classes = 10
+       nb_epoch = 30
+       optimizer=SGD
+       Results: Loss- 12%
+
+![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB3/Documentation/Screenshot%20(179).png)
+
+![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB3/Documentation/Screenshot%20(180).png)
+Case 3: batch_size = 40
+       nb_classes = 10
+       nb_epoch = 20
+       optimizer=SGD
+       Results: Loss- 14%
 
 2) To achieve logistic regression, we used to MNIST dataset of handwritten digits. We built a Sequential model and tuned the model with varying hyperparameters and checked which suited the best while calculating the loss and accuracy and also plotting these values in tensorboard. We had 4 cases:
 
