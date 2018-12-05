@@ -7,9 +7,9 @@
 ### ICP team ID: 9        
 
 ### Video Link:       
- https://www.youtube.com/watch?v=ye5f3EigpWk              
+ https://www.youtube.com/watch?v=XUDIO2N4BxQ                      
 
-### Github Source Code Link: https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/tree/master/LAB3                
+### Github Source Code Link: https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/tree/master/LAB4                         
 
 **Introduction:**
 
