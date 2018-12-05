@@ -85,5 +85,3 @@ Results:
 
 Looking at the results above, it looks like CNN works best with text classification against RNN and LSTM as it has got a very good accuracy with less loss.
 
-
-Looking at the statistics we realised that CASE1-CASE3 performed better that CASE4, since loss was less by 2%. 
