@@ -87,7 +87,6 @@ Looking at the results above, it looks like CNN works best with text classificat
 
 4) Image classification with CNN model: Here we have taken cifar100 dataset to train our model. Cifar100 dataset contains 100 different classes where each class contains several different images. We applied CNN model on the dataset for prediction. The images in test data belongs to one of the classes.
 
-![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/DL_ICP6/Documentation/Screenshot%20(221).png)
-
+![](https://github.com/vinayjaibheem/CSEE5590_python_deep_learning/blob/master/LAB4/Documentation/Screenshot%20(221).png)
 
 
